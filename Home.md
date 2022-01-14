@@ -1,4 +1,4 @@
-Welcome to the Mountain_Guarder wiki!
+Welcome to the Mountain_Guarder wiki! This page is currently a work-in-progress, so there isn't really anything here.
 
 We're no strangers to love
 You know the rules and so do I
