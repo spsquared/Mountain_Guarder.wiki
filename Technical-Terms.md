@@ -1,3 +1,5 @@
+[Home](Home)
+
 This wiki will use a lot of terminology referencing parts of the game. Here is a table for all of them
 
 | Term | Definition |
