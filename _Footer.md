@@ -1,2 +1,2 @@
 ### [Back to top](#top)
-[Technical Terms](technical_terms)
+[Technical Terms](Technical-Terms)
