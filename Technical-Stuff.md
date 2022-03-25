@@ -1,3 +1,5 @@
+[Home](Home)
+
 Mountain Guarder comes with a few tools for modding and running your own servers. These include the [MGIC tool](https://mountainguarder.herokuapp.com/itemcreator) and soon-to-be-added game asset editors for custom quests, monsters, projectiles, and shops.
 
 There's one item that can be accessed in-game- Debug tools.
